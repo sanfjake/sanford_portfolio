@@ -1,92 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio website of Jake W Sanford, showcasing coding skills and projects.">
-    <meta name="keywords" content="Jake Sanford, portfolio, software developer, coding projects">
-    <title>Jake W Sanford</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="css/profile.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Jake Sanford runs IT for a southern Idaho clinic and gym. Explore field experience, public projects and a résumé.">
+  <title>IT operations &amp; systems support | Jake Sanford</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/profile.css">
 </head>
-
 <body>
-    <header>
-        <nav class="Navbar">
-            <a href="#Home" class="active">Home</a>
-            <a href="#About">About</a>
-            <a href="#GitHub">GitHub</a>
-            <a href="goals.html#Contact">Contact</a>
-            <a href="resume.html">Resume</a>
-            <a href="cover_letter.html">Cover Letter</a>
-            <a href="goals.html">Goals</a>
-        </nav>
-    </header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="frame head-inner">
+  <a class="brand" href="index.html" aria-label="Jake Sanford, home"><span class="monogram" aria-hidden="true">JS</span><span>Jake Sanford</span></a>
+  <nav aria-label="Main navigation"><a href="work.html">IT work</a><a href="index.html#GitHub">Projects</a><a href="resume.html">Résumé</a><a href="goals.html#Contact">Contact</a></nav>
+</div></header>
+<main id="main">
 
-    <section id="Home">
-        <div class="Welcome">
-            <h1>Jake W Sanford</h1>
-            <p>Welcome to my portfolio! I am currently attending WGU's Software Engineering Bachelors degree.
-                This webpage is to showcase my projects and knowledge of coding.
-            </p>
+<section class="hero" id="Home">
+  <div class="frame hero-grid">
+    <div class="hero-copy">
+      <p class="overline">IT operations &amp; systems support</p>
+      <h1>Jake<br><em>Sanford.</em></h1>
+      <p class="hero-lead">I’ve managed the IT behind my chiropractic practice since 2018. I also keep Overland Fitness running and work with cattle here in southern Idaho.</p>
+      <div class="actions"><a class="button" href="work.html">Explore my IT work</a><a class="text-link" href="resume.html">View résumé</a></div>
+    </div>
+    <figure class="portrait">
+      <div class="portrait-window">
+        <div class="portrait-crop">
+          <img src="assets/jake-sanford-smiling.webp" width="900" height="900" fetchpriority="high" alt="Jake Sanford smiling">
         </div>
-    </section>
-
-    <section id="About">
-        <div class="section-container">
-            <div class="gallery-container">
-                <div class="gallery">
-                    <div class="gallery-row">
-                        <img src="images/family2.0.JPG" alt="Jake Sanford's Family">
-                        <img src="images/christmas.png" alt="Christmas">
-                    </div>
-                    <div class="gallery-row">
-                        <img src="images/kids.JPG" alt="Kids">
-                        <img src="images/walk.png" alt="Walk">
-                    </div>
-                    <div class="gallery-row">
-                        <img src="images/trailer.jpg" alt="Trailer">
-                    </div>
-                </div>
-            </div>
-            <div class="about-text">
-                <h2>About Me</h2>
-                <p>
-                    I am a software developer who loves to code! As a father of four, I enjoy
-                    time with my family and traveling. I am set to graduate from WGU's Bachelors of Software Engineering in
-                    2026.
-                    Where I plan on changing fields from Chiropractic to Software Engineering. Below is a great rehab video
-                    I created for my chiropractic business
-                    which will help with programmers upper back and neck pain.
-                </p>
-                <a href="https://www.youtube.com/watch?v=BU0yageEO0w" target="_blank" class="video-button">Watch My Video</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="GitHub">
-        <div class="section-container">
-            <h2>GitHub</h2>
-            <p>
-                Explore more of my work and coding projects on my
-                <a href="https://github.com/sanfjake" target="_blank" class="GitHub_Link"
-                   aria-label="Visit Jake Sanford's GitHub Profile">
-                    GitHub Profile
-                </a>
-            </p>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2024 Jake W Sanford. All rights reserved.</p>
-        <p>
-            <a href="mailto:jake.w.sanford@gmail.com">Email</a> |
-            <a href="https://github.com/sanfjake" target="_blank" class="GitHub_Link">
-                GitHub
-            </a>
-        </p>
-    </footer>
+      </div>
+      <figcaption><span>Heyburn, near Rupert, Idaho</span><span>English &amp; Spanish</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section id="About" class="feature section">
+  <div class="frame">
+    <h2>How I keep systems running.</h2>
+    <div class="field-pair">
+      <article>
+        <p class="overline">Overland Fitness</p>
+        <h3>Getting members back through the door</h3>
+        <p>When the gym door stopped unlocking, I traced the loss of connectivity to its network switch. Fixing the switch restored member access.</p>
+        <a class="text-link" href="work.html#gymmaster">Read the outage report</a>
+      </article>
+      <article>
+        <p class="overline">Mini-Cassia Chiropractic</p>
+        <h3>Catching website errors before patients see them</h3>
+        <p>A change to the clinic website triggers checks for broken links and inconsistent office hours. One run checked all ten public pages, the sitemap and the 404 page.</p>
+        <a class="text-link" href="work.html#prevention">See the check and its result</a>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="GitHub" class="projects section">
+  <div class="frame">
+    <p class="overline">Software &amp; web development</p>
+    <h2>Selected projects.</h2>
+    <article class="project-row">
+      <div class="project-type">Windows / PowerShell</div>
+      <div><h3>Windows endpoint report</h3><p>A read-only lab script reports the Windows build, free space on the system drive and uptime. The work sample includes output from a Windows test machine.</p></div>
+      <a class="text-link" href="work.html#windows-lab">Explore the lab</a>
+    </article>
+    <article class="project-row"><div class="project-type">Healthcare / Web</div><div><h3>Mini-Cassia Chiropractic</h3><p>The clinic website helps patients find services and contact the office. Its automated checks cover links, page titles and image descriptions.</p></div><a class="text-link" href="https://github.com/sanfjake/mccsm/blob/main/scripts/check_site.py">View site checks</a></article>
+    <article class="project-row"><div class="project-type">Fitness / Web</div><div><h3>Overland Fitness</h3><p>English and Spanish signup guides walk new members from choosing a membership to using the GymMaster app.</p></div><a class="text-link" href="https://github.com/sanfjake/overlandfitness/tree/main/signup">View the guides on GitHub</a></article>
+    <article class="project-row"><div class="project-type">Healthcare / Software</div><div><h3>ChiroSolutions</h3><p>I’m developing an electronic health record application around the way I document patient visits. The local development environment uses Docker and PostgreSQL.</p></div><span class="project-note">In development<br>Private repository</span></article>
+  </div>
+</section>
+<section class="section credentials" id="credentials">
+  <div class="frame split">
+    <div><h2>Certifications &amp; credentials.</h2></div>
+    <dl class="credential-list">
+      <div><dt>Active certification</dt><dd>AWS Certified Cloud Practitioner</dd></div>
+      <div><dt>Earned badge</dt><dd>WGU front-end web development</dd></div>
+      <div><dt>Expired certifications</dt><dd>CompTIA A+, Network+ and Security+</dd></div>
+      <div><dt>Renewal unverified</dt><dd>ITIL Foundation · Previously earned</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="site-foot"><div class="frame foot-inner"><p><strong>Jake Sanford</strong> <span>Heyburn, Idaho</span></p><div><a href="mailto:jake.w.sanford@gmail.com">Email Jake</a><a href="https://github.com/sanfjake">GitHub profile</a></div></div></footer>
 </body>
-
 </html>
