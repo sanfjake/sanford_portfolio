@@ -4,7 +4,7 @@
 
 I’ve managed IT for Mini-Cassia Chiropractic since 2018. I support the Windows desktops, network, business software and peripherals my practice depends on. I also own Overland Fitness, where a fault in a network switch can keep a member from getting through the front door.
 
-[Download my résumé (PDF)](assets/jake-sanford-resume.pdf) · [Contact me by email](mailto:jake.w.sanford@gmail.com)
+[Open the live portfolio](https://jake-sanford.pages.dev/) · [Download my résumé (PDF)](assets/jake-sanford-resume.pdf) · [Contact me by email](mailto:jake.w.sanford@gmail.com)
 
 ## Field note from Overland Fitness
 
