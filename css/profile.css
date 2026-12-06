@@ -122,6 +122,21 @@ h3 { font-size: clamp(1.3rem, 2.2vw, 1.9rem); letter-spacing: -.04em; line-heigh
 .resume-layout li + li, .resume-layout h3 + p { margin-top: .25rem; }
 .resume-layout p + p { margin-top: .75rem; }
 .print-portfolio { display: none; }
+.field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 6rem); margin-top: 2.4rem; }
+.field-pair article { border-top: 1px solid #9db7ff; padding-top: 1.3rem; }
+.field-pair h3 { max-width: 25ch; margin-bottom: .75rem; }
+.field-pair article > p:not(.overline) { max-width: 49ch; }
+.field-pair .text-link { margin-top: .55rem; }
+.credentials, .evidence-section { background: var(--pink-wash); }
+.credential-list > div { padding: .75rem 0; border-top: 1px solid var(--line); }
+.credential-list dt, .lab-result figcaption { font-weight: 750; }
+.credential-list dd { color: var(--ink); }
+.evidence img { width: 100%; height: auto; border: 1px solid var(--line); }
+.evidence figcaption { margin-top: .55rem; font-size: .93rem; color: var(--muted); }
+.lab-result { background: var(--ink); color: var(--paper); padding: clamp(.9rem, 2vw, 1.5rem); }
+.lab-result figcaption { font-size: .95rem; }
+.lab-result pre { margin: .75rem 0 0; white-space: pre-wrap; font-size: clamp(.83rem, 2vw, 1rem); }
+@media (max-width: 42rem) { .field-pair { grid-template-columns: 1fr; } }
 @media (max-width: 52rem) {
   .hero-grid { grid-template-columns: minmax(0, 1.13fr) minmax(0, .87fr); gap: 2.1rem; }
   .hero h1 { color: var(--blue); font-size: clamp(5.6rem, 12vw, 7rem); }

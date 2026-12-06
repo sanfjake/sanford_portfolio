@@ -16,11 +16,45 @@
   <nav aria-label="Main navigation"><a href="work.html" aria-current="page">IT work</a><a href="index.html#GitHub">Projects</a><a href="resume.html">Résumé</a><a href="goals.html#Contact">Contact</a></nav>
 </div></header>
 <main id="main">
-<section class="page-intro"><div class="frame"><p class="overline">IT work</p><h1>Field notes.</h1><p class="intro-copy">Examples from the systems I support at Mini-Cassia Chiropractic and Overland Fitness.</p></div></section>
+<section class="page-intro"><div class="frame"><p class="overline">IT work</p><h1>Field notes.</h1><p class="intro-copy">Incident response and preventive checks from my businesses, plus a Windows administration lab.</p></div></section>
 <section id="gymmaster" class="section case-full">
   <div class="frame split">
     <header><p class="overline">Overland Fitness / Network troubleshooting</p><h2>Restoring member access.</h2><p class="aside-copy">GymMaster door system<br>Physical access &amp; network hardware</p></header>
     <dl class="observations"><dt>What members saw</dt><dd>The gym door wouldn’t unlock for people trying to enter.</dd><dt>What I found</dt><dd>The GymMaster door system wasn’t getting an internet connection. I traced the loss of connectivity to the network switch.</dd><dt>What fixed it</dt><dd>I fixed the switch, restoring connectivity to the door system so members could get in again.</dd></dl>
+  </div>
+</section>
+<section id="prevention" class="section evidence-section">
+  <div class="frame split">
+    <header>
+      <p class="overline">Mini-Cassia Chiropractic / Automation</p>
+      <h2>Checking a change before it goes live.</h2>
+      <p class="aside-copy">A broken contact link can cost a patient a visit. Two pages showing different hours can do the same.</p>
+    </header>
+    <div class="flow">
+      <p>The clinic repository runs a Python check on pull requests targeting <code>main</code> and again after a push to that branch. It checks internal links, page titles, office hours and the sitemap. A failure lists the affected file so the change can be corrected.</p>
+      <figure class="evidence"><img src="assets/clinic-validation-run.jpg" width="964" height="90" alt="GitHub Actions marked the clinic website check successful for commit dcd1398 in six seconds."><figcaption>November 11, 2026 · Passed after a headshot update. The check covered 10 pages, assets, metadata, hours, the sitemap and the 404 page.</figcaption></figure>
+      <div class="actions"><a class="text-link" href="https://github.com/sanfjake/mccsm/actions/runs/43121328953">Open the completed run</a><a class="text-link" href="https://github.com/sanfjake/mccsm/blob/dcd1398a6cf07ab473622060ba6543aeb8a8ee7d/scripts/check_site.py">Read the Python check</a></div>
+    </div>
+  </div>
+</section>
+<section id="windows-lab" class="section">
+  <div class="frame split">
+    <header>
+      <p class="overline">Windows administration lab</p>
+      <h2>A quick endpoint check.</h2>
+      <p class="aside-copy">PowerShell · Tested on a GitHub-hosted Windows runner</p>
+    </header>
+    <div class="flow">
+      <p>This script reads three local values before troubleshooting a Windows machine. The build identifies the OS version, free space helps assess storage pressure, and uptime shows how recently Windows started.</p>
+      <figure class="lab-result">
+        <figcaption>PowerShell output · December 6, 2026</figcaption>
+        <pre><samp>OSBuild            : 26100
+SystemDriveFreeGiB : 26.8
+UptimeHours        : 0.1</samp></pre>
+      </figure>
+      <p><strong>How I’d use the result.</strong> If an update failed on this machine, I’d compare the 26.8 GiB available with the update’s space requirement and check its error log before deciding whether cleanup would help.</p>
+      <div class="actions"><a class="text-link" href="https://github.com/sanfjake/sanford_portfolio/blob/49a37bc5338b3b13b29eb3385b7bcfd998443d4b/labs/Get-EndpointSummary.ps1">Read the PowerShell script</a><a class="text-link" href="https://github.com/sanfjake/sanford_portfolio/actions/runs/47713425332">Verify the Windows run</a><a class="text-link" href="assets/windows-endpoint-output.jpg">View the output image</a></div>
+    </div>
   </div>
 </section>
 <section class="section support">

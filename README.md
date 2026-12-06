@@ -12,10 +12,22 @@ Members reported that the GymMaster door wouldn’t unlock. I traced the issue t
 
 My other support work includes Google Workspace permissions and multifactor authentication, printing problems, security camera faults, and business website display issues.
 
+The clinic website also runs preventive checks for broken links and inconsistent office hours. [See a successful run](https://github.com/sanfjake/mccsm/actions/runs/43121328953).
+
+## Certifications and credentials
+
+| Status | Credential |
+| --- | --- |
+| Active | AWS Certified Cloud Practitioner |
+| Earned badge | WGU front-end web development |
+| Expired | CompTIA A+, Network+ and Security+ |
+| Renewal unverified | ITIL Foundation, previously earned |
+
 ## Selected projects
 
 | Project | My work |
 | --- | --- |
+| Windows endpoint lab | A read-only [PowerShell script](labs/Get-EndpointSummary.ps1) reports OS build, free disk space and uptime. [See the Windows test run](https://github.com/sanfjake/sanford_portfolio/actions/runs/47713425332). |
 | Mini-Cassia Chiropractic | Built and maintain a clinic website with [automated checks for links and page metadata](https://github.com/sanfjake/mccsm/blob/main/scripts/check_site.py). |
 | Overland Fitness | Created [English and Spanish signup guides](https://github.com/sanfjake/overlandfitness/tree/main/signup) for members using GymMaster. |
 | ChiroSolutions | Developing a chiropractic electronic health record application using Docker, PostgreSQL and Git. The source repository is private. |
