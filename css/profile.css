@@ -64,8 +64,9 @@ h3 { font-size: clamp(1.3rem, 2.2vw, 1.9rem); letter-spacing: -.04em; line-heigh
 .text-link:hover { text-decoration-thickness: 2px; }
 .portrait { width: 100%; max-width: 28.75rem; justify-self: end; position: relative; padding-right: .85rem; }
 .portrait-window { position: relative; isolation: isolate; }
-.portrait-window::before { content: ""; position: absolute; z-index: -1; inset: .85rem -.85rem -.85rem .85rem; background: repeating-linear-gradient(135deg, var(--pink) 0 2px, transparent 2px 8px); }
-.portrait-window img { width: 100%; height: auto; aspect-ratio: .99; object-fit: cover; object-position: 50% 41%; filter: grayscale(1) contrast(1.035); background: var(--line); }
+.portrait-window::before { content: ""; position: absolute; z-index: -1; inset: .65rem -.65rem -.65rem .65rem; border-radius: 50%; background: repeating-linear-gradient(135deg, var(--pink) 0 2px, transparent 2px 8px); }
+.portrait-crop { overflow: hidden; border-radius: 50%; background: var(--paper); }
+.portrait-crop img { width: 100%; height: auto; transform: scale(1.1); filter: grayscale(1) contrast(1.035); }
 .portrait figcaption { justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; padding-top: 1.6rem; font-size: .82rem; font-weight: 600; color: var(--muted); }
 .section { padding-block: clamp(3.4rem, 6.5vw, 6.1rem); }
 .feature, .site-foot { background: var(--blue); color: var(--paper); }
@@ -137,7 +138,6 @@ h3 { font-size: clamp(1.3rem, 2.2vw, 1.9rem); letter-spacing: -.04em; line-heigh
   .hero-grid { gap: 2.4rem; padding-block: 2.8rem 2.3rem; }
   .hero h1 { color: var(--blue); font-size: clamp(5.9rem, 17vw, 8.3rem); }
   .portrait { justify-self: start; width: 100%; max-width: 24rem; }
-  .portrait-window img { aspect-ratio: 1.4; object-position: 50% 36%; }
   .portrait figcaption { padding-top: 1.35rem; }
   .case-grid, .split { gap: 1.35rem; }
   .desktop-break { display: none; }
