@@ -1,0 +1,28 @@
+name: Windows endpoint lab
+on:
+  push:
+    paths:
+      - labs/Get-EndpointSummary.ps1
+      - .github/workflows/windows-lab.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Run and verify the local endpoint report
+        shell: powershell
+        run: |
+          $report = & ./labs/Get-EndpointSummary.ps1
+          if ($report.OSBuild -notmatch '^\d+$' -or $null -eq $report.SystemDriveFreeGiB -or
+              $null -eq $report.UptimeHours -or $report.SystemDriveFreeGiB -lt 0 -or $report.UptimeHours -lt 0) {
+              throw 'The endpoint report returned an invalid build, free space, or uptime.'
+          }
+          $output = ($report | Format-List | Out-String).Trim()
+          Write-Output $output
+          @('### Windows endpoint report', '', '```text', $output, '```') | Out-File -Append -Encoding utf8 $env:GITHUB_STEP_SUMMARY
