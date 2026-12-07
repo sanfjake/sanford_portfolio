@@ -20,8 +20,7 @@ The clinic website also runs preventive checks for broken links and inconsistent
 | --- | --- |
 | Active | AWS Certified Cloud Practitioner |
 | Earned badge | WGU front-end web development |
-| Expired | CompTIA A+, Network+ and Security+ |
-| Renewal unverified | ITIL Foundation, previously earned |
+| Expired | ITIL Foundation, CompTIA A+, Network+, and Security+ |
 
 ## Selected projects
 
